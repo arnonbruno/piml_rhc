@@ -3,11 +3,12 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 import json
+from pathlib import Path
 
-# loading model config
-# This path should be correct for your environment
+# Load the configuration bundled with this checkout, regardless of the caller's
+# working directory or whether the original development machine is available.
 try:
-    with open('/home/bruno/Documents/light-of-aman/Thesis/Python/project/config/config.json', 'r') as f:
+    with (Path(__file__).resolve().parent / 'config' / 'config.json').open() as f:
         config = json.load(f)
 except FileNotFoundError:
     print("Warning: Could not load config.json in models.py. Using default values.")

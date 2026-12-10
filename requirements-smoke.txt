@@ -1,0 +1,2 @@
+# CPU-only PyTorch for the synthetic checkpoint smoke test.
+torch==2.14.0+cpu

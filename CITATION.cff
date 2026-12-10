@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper."
+type: software
+title: "PIML-RHC: Physics-Informed Transformer Control for Eco-Driving"
+authors:
+  - family-names: Dos Santos
+    given-names: Arnon Bruno Ventrilho
+repository-code: "https://github.com/arnonbruno/piml_rhc"
+preferred-citation:
+  type: conference-paper
+  title: "PIML-RHC as a Control Method: A Physics-Informed Transformer Policy for Real-Time Eco-Driving"
+  authors:
+    - family-names: Dos Santos
+      given-names: Arnon Bruno Ventrilho
+    - family-names: Zanata Alves
+      given-names: Marco Antonio
+    - family-names: de Oliveira
+      given-names: Luiz Eduardo Soares
+  year: 2026
+  publisher:
+    name: IEEE
+  url: "https://ieeexplore.ieee.org/abstract/document/11616493/"
