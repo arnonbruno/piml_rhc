@@ -143,7 +143,7 @@
     },
     
     "paths": {
-        "base_project_dir": "/home/bruno/Documents/light-of-aman/Thesis/Python/project",
+        "base_project_dir": ".",
         "config_dir": "config",
         "checkpoints_dir": "checkpoints",
         "plots_dir": "plots",
